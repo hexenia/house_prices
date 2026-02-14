@@ -1,0 +1,1 @@
+Этот репозиторий содержит проект по соревнованию House Prices - Advanced Regression Techniques
